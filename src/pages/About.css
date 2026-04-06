@@ -1,0 +1,16 @@
+.about {
+    padding: 50px;
+    text-align: center;
+}
+
+.team {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.member img {
+    width: 150px;
+    border-radius: 50%;
+}

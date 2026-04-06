@@ -1,0 +1,31 @@
+.top-bar {
+    background: #0a2a5e;
+    color: white;
+    text-align: center;
+    padding: 8px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: white;
+    align-items: center;
+}
+
+.logo {
+    color: #0a2a5e;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.book-btn {
+    background: orange;
+    color: white !important;
+    padding: 8px 15px;
+    border-radius: 20px;
+}

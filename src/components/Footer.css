@@ -1,0 +1,15 @@
+.footer {
+    background: #0a2a5e;
+    color: white;
+    padding: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 20px;
+}
